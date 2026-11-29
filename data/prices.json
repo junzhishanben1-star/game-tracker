@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-28T23:26:13.231981",
+  "updated": "2026-11-29T05:56:12.787987",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
     {
       "name": "Nintendo Switch 2 国内版",
       "jan": "4902370553024",
-      "buyback": 54200,
+      "buyback": 54000,
       "category": "Switch 2",
       "retail": 49980,
-      "rate": 108.44
+      "rate": 108.04
     },
     {
       "name": "Nintendo Switch 2 Proコントローラー",
@@ -62,7 +62,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 50700,
+      "buyback": 50900,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -222,7 +222,7 @@
     {
       "name": "instax mini 13 キャンディピンク",
       "jan": "4547410564648",
-      "buyback": 11200,
+      "buyback": 11000,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -230,7 +230,7 @@
     {
       "name": "instax mini 13 ドリーミーパープル",
       "jan": "4547410564679",
-      "buyback": 11200,
+      "buyback": 11000,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -238,7 +238,7 @@
     {
       "name": "instax mini 13 フロストブルー",
       "jan": "4547410564631",
-      "buyback": 11200,
+      "buyback": 11000,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -246,7 +246,7 @@
     {
       "name": "instax mini 13 ラグーングリーン",
       "jan": "4547410564655",
-      "buyback": 11200,
+      "buyback": 11000,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -254,7 +254,7 @@
     {
       "name": "instax mini 13 クレイホワイト",
       "jan": "4547410564662",
-      "buyback": 11200,
+      "buyback": 11000,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -286,18 +286,18 @@
     {
       "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
       "jan": "4547410377224",
-      "buyback": 1220,
+      "buyback": 1210,
       "category": "その他",
       "retail": 1100,
-      "rate": 110.91
+      "rate": 110.0
     },
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 20枚 WW2",
       "jan": "4547410370003",
-      "buyback": 2410,
+      "buyback": 2400,
       "category": "その他",
       "retail": 2100,
-      "rate": 114.76
+      "rate": 114.29
     },
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 10枚 WW1",
