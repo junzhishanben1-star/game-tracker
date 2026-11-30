@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:34:34.219932",
+  "updated": "2026-11-30T22:01:06.250210",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
@@ -62,7 +62,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 51000,
+      "buyback": 51200,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -86,7 +86,7 @@
     {
       "name": "Xbox series x",
       "jan": "4549576275383",
-      "buyback": 123800,
+      "buyback": 124000,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -94,7 +94,7 @@
     {
       "name": "Xbox series x",
       "jan": "4549576161617",
-      "buyback": 123800,
+      "buyback": 124000,
       "category": "その他",
       "retail": 0,
       "rate": 0
