@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-30T22:01:06.250210",
+  "updated": "2026-12-01T14:38:31.730106",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
     {
       "name": "Nintendo Switch 2 国内版",
       "jan": "4902370553024",
-      "buyback": 54000,
+      "buyback": 53700,
       "category": "Switch 2",
       "retail": 49980,
-      "rate": 108.04
+      "rate": 107.44
     },
     {
       "name": "Nintendo Switch 2 Proコントローラー",
       "jan": "4902370552843",
-      "buyback": 8600,
+      "buyback": 8700,
       "category": "Switch 2",
       "retail": 9878,
-      "rate": 87.06
+      "rate": 88.07
     },
     {
       "name": "Samsung microSD Express Card 256GB for Nintendo Switch 2",
@@ -36,17 +36,9 @@
       "rate": 111.64
     },
     {
-      "name": "Nintendo Switch ニンテンドーサウンドクロック Alarmo",
-      "jan": "4902370552195",
-      "buyback": 10700,
-      "category": "Switch",
-      "retail": 0,
-      "rate": 0
-    },
-    {
       "name": "Nintendo Switch Lite グレー",
       "jan": "4902370542929",
-      "buyback": 28700,
+      "buyback": 28800,
       "category": "Switch",
       "retail": 0,
       "rate": 0
@@ -54,7 +46,7 @@
     {
       "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
       "jan": "4948872417525",
-      "buyback": 15000,
+      "buyback": 15600,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -62,7 +54,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 51200,
+      "buyback": 51300,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -70,7 +62,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 229700,
+      "buyback": 232000,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -78,7 +70,7 @@
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
       "jan": "4948872416030",
-      "buyback": 9300,
+      "buyback": 9400,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -86,7 +78,7 @@
     {
       "name": "Xbox series x",
       "jan": "4549576275383",
-      "buyback": 124000,
+      "buyback": 124300,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -94,15 +86,7 @@
     {
       "name": "Xbox series x",
       "jan": "4549576161617",
-      "buyback": 124000,
-      "category": "その他",
-      "retail": 0,
-      "rate": 0
-    },
-    {
-      "name": "Steam Controller",
-      "jan": "0814585022803",
-      "buyback": 22200,
+      "buyback": 124300,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -118,7 +102,7 @@
     {
       "name": "ディスプレイスタンド付き",
       "jan": "4902370554564",
-      "buyback": 13200,
+      "buyback": 13500,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -166,7 +150,23 @@
     {
       "name": "Nintendo Switch Joy-Con 2 (L)/(R) ブルー/ライトイエロー BEE-A-JACAC",
       "jan": "4902370554205",
+      "buyback": 8300,
+      "category": "Switch 2",
+      "retail": 0,
+      "rate": 0
+    },
+    {
+      "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトブルー/ライトレッド BEE-A-JAAAA",
+      "jan": "4902370552744",
       "buyback": 8200,
+      "category": "Switch 2",
+      "retail": 9878,
+      "rate": 83.01
+    },
+    {
+      "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトパープル/ライトグリーン BEE-A-JABAB",
+      "jan": "4902370553871",
+      "buyback": 8300,
       "category": "Switch 2",
       "retail": 0,
       "rate": 0
@@ -222,7 +222,7 @@
     {
       "name": "instax mini 13 キャンディピンク",
       "jan": "4547410564648",
-      "buyback": 10900,
+      "buyback": 10500,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -230,7 +230,7 @@
     {
       "name": "instax mini 13 ドリーミーパープル",
       "jan": "4547410564679",
-      "buyback": 10900,
+      "buyback": 10500,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -238,7 +238,7 @@
     {
       "name": "instax mini 13 フロストブルー",
       "jan": "4547410564631",
-      "buyback": 10900,
+      "buyback": 10500,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -246,7 +246,7 @@
     {
       "name": "instax mini 13 ラグーングリーン",
       "jan": "4547410564655",
-      "buyback": 10900,
+      "buyback": 10500,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -254,7 +254,7 @@
     {
       "name": "instax mini 13 クレイホワイト",
       "jan": "4547410564662",
-      "buyback": 10900,
+      "buyback": 10500,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -286,18 +286,18 @@
     {
       "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
       "jan": "4547410377224",
-      "buyback": 1200,
+      "buyback": 1150,
       "category": "その他",
       "retail": 1100,
-      "rate": 109.09
+      "rate": 104.55
     },
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 20枚 WW2",
       "jan": "4547410370003",
-      "buyback": 2400,
+      "buyback": 2330,
       "category": "その他",
       "retail": 2100,
-      "rate": 114.29
+      "rate": 110.95
     },
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 10枚 WW1",
@@ -326,10 +326,10 @@
     {
       "name": "instax mini 12 クレイホワイト",
       "jan": "4547410489149",
-      "buyback": 11200,
+      "buyback": 10700,
       "category": "その他",
       "retail": 16800,
-      "rate": 66.67
+      "rate": 63.69
     },
     {
       "name": "Apple HomePod mini 2 MGHJ4J/A [ミッドナイト]",
