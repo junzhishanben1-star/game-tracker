@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-04T09:31:40.611943",
+  "updated": "2026-12-04T20:24:08.786268",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
+    {
+      "name": "ディスプレイスタンド付き",
+      "jan": "4902370554564",
+      "buyback": 14100,
+      "category": "その他",
+      "retail": 0,
+      "rate": 0
+    },
     {
       "name": "Nintendo Switch 2 Proコントローラー",
       "jan": "4902370552843",
@@ -104,14 +112,6 @@
       "jan": "4902370554595",
       "buyback": 54500,
       "category": "Switch 2",
-      "retail": 0,
-      "rate": 0
-    },
-    {
-      "name": "ディスプレイスタンド付き",
-      "jan": "4902370554564",
-      "buyback": 14100,
-      "category": "その他",
       "retail": 0,
       "rate": 0
     },
