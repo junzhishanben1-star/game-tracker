@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:24:08.786268",
+  "updated": "2026-12-05T02:47:01.638790",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
@@ -38,7 +38,7 @@
     {
       "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
       "jan": "4948872417525",
-      "buyback": 16000,
+      "buyback": 15500,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -62,10 +62,10 @@
     {
       "name": "PlayStation 5 slim CFI-2000A01",
       "jan": "4948872415934",
-      "buyback": 126000,
+      "buyback": 126300,
       "category": "PS5",
       "retail": 79980,
-      "rate": 157.54
+      "rate": 157.91
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
@@ -286,18 +286,18 @@
     {
       "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
       "jan": "4547410550955",
-      "buyback": 2580,
+      "buyback": 2560,
       "category": "その他",
       "retail": 2178,
-      "rate": 118.46
+      "rate": 117.54
     },
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 20枚 WW2",
       "jan": "4547410370003",
-      "buyback": 2330,
+      "buyback": 2300,
       "category": "その他",
       "retail": 2100,
-      "rate": 110.95
+      "rate": 109.52
     },
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 10枚 WW1",
