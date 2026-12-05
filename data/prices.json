@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-05T02:47:01.638790",
+  "updated": "2026-12-05T11:33:42.331037",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
     {
       "name": "ディスプレイスタンド付き",
       "jan": "4902370554564",
-      "buyback": 14100,
+      "buyback": 14200,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -46,7 +46,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 52500,
+      "buyback": 52600,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -54,7 +54,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 237700,
+      "buyback": 239700,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -134,10 +134,10 @@
     {
       "name": "Nintendo Switch 2 多言語対応版",
       "jan": "4902370552683",
-      "buyback": 81500,
+      "buyback": 81000,
       "category": "Switch 2",
       "retail": 69980,
-      "rate": 116.46
+      "rate": 115.75
     },
     {
       "name": "Nintendo Switch 2 国内版",
