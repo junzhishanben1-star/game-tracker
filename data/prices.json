@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:06:14.391501",
+  "updated": "2026-12-06T11:28:22.383419",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
@@ -38,7 +38,7 @@
     {
       "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
       "jan": "4948872417525",
-      "buyback": 15500,
+      "buyback": 15000,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -62,10 +62,10 @@
     {
       "name": "PlayStation 5 slim CFI-2000A01",
       "jan": "4948872415934",
-      "buyback": 126300,
+      "buyback": 126500,
       "category": "PS5",
       "retail": 79980,
-      "rate": 157.91
+      "rate": 158.16
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
@@ -78,7 +78,7 @@
     {
       "name": "Xbox series x",
       "jan": "4549576275383",
-      "buyback": 126300,
+      "buyback": 126500,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -86,7 +86,7 @@
     {
       "name": "Xbox series x",
       "jan": "4549576161617",
-      "buyback": 126300,
+      "buyback": 126500,
       "category": "その他",
       "retail": 0,
       "rate": 0
