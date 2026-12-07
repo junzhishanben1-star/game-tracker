@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:17:50.071622",
+  "updated": "2026-12-07T12:46:41.118732",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
@@ -20,14 +20,6 @@
       "rate": 88.07
     },
     {
-      "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトパープル/ライトグリーン BEE-A-JABAB",
-      "jan": "4902370553871",
-      "buyback": 8400,
-      "category": "Switch 2",
-      "retail": 0,
-      "rate": 0
-    },
-    {
       "name": "Nintendo Switch Lite グレー",
       "jan": "4902370542929",
       "buyback": 29500,
@@ -36,17 +28,17 @@
       "rate": 0
     },
     {
-      "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
-      "jan": "4948872417525",
-      "buyback": 15000,
+      "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
+      "jan": "4948872417419",
+      "buyback": 53300,
       "category": "PS5",
       "retail": 0,
       "rate": 0
     },
     {
-      "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
-      "jan": "4948872417419",
-      "buyback": 52600,
+      "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
+      "jan": "4948872418249",
+      "buyback": 53300,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -54,7 +46,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 239700,
+      "buyback": 241200,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -62,10 +54,10 @@
     {
       "name": "PlayStation 5 slim CFI-2000A01",
       "jan": "4948872415934",
-      "buyback": 126500,
+      "buyback": 127500,
       "category": "PS5",
       "retail": 79980,
-      "rate": 158.16
+      "rate": 159.41
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
@@ -78,7 +70,7 @@
     {
       "name": "Xbox series x",
       "jan": "4549576275383",
-      "buyback": 126800,
+      "buyback": 127300,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -86,7 +78,7 @@
     {
       "name": "Xbox series x",
       "jan": "4549576161617",
-      "buyback": 126800,
+      "buyback": 127300,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -172,12 +164,12 @@
       "rate": 0
     },
     {
-      "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
-      "jan": "4547410377224",
-      "buyback": 1140,
-      "category": "その他",
-      "retail": 1100,
-      "rate": 103.64
+      "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトブルー/ライトレッド BEE-A-JAAAA",
+      "jan": "4902370552744",
+      "buyback": 8200,
+      "category": "Switch 2",
+      "retail": 9878,
+      "rate": 83.01
     },
     {
       "name": "instax mini Evo 2 チェキ ブラック",
@@ -282,6 +274,14 @@
       "category": "その他",
       "retail": 30580,
       "rate": 67.04
+    },
+    {
+      "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
+      "jan": "4547410377224",
+      "buyback": 1150,
+      "category": "その他",
+      "retail": 1100,
+      "rate": 104.55
     },
     {
       "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
