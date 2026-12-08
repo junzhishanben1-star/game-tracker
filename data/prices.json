@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:46:41.118732",
+  "updated": "2026-12-08T04:01:13.330039",
   "source": "mobile-ichiban.com",
   "count": 46,
   "products": [
@@ -30,7 +30,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 53300,
+      "buyback": 53600,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -38,7 +38,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
       "jan": "4948872418249",
-      "buyback": 53300,
+      "buyback": 53600,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -54,10 +54,10 @@
     {
       "name": "PlayStation 5 slim CFI-2000A01",
       "jan": "4948872415934",
-      "buyback": 127500,
+      "buyback": 127700,
       "category": "PS5",
       "retail": 79980,
-      "rate": 159.41
+      "rate": 159.66
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
@@ -214,7 +214,7 @@
     {
       "name": "instax mini 13 キャンディピンク",
       "jan": "4547410564648",
-      "buyback": 10500,
+      "buyback": 10600,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -222,7 +222,7 @@
     {
       "name": "instax mini 13 ドリーミーパープル",
       "jan": "4547410564679",
-      "buyback": 10500,
+      "buyback": 10600,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -230,7 +230,7 @@
     {
       "name": "instax mini 13 フロストブルー",
       "jan": "4547410564631",
-      "buyback": 10500,
+      "buyback": 10600,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -246,7 +246,7 @@
     {
       "name": "instax mini 13 クレイホワイト",
       "jan": "4547410564662",
-      "buyback": 10500,
+      "buyback": 10600,
       "category": "その他",
       "retail": 0,
       "rate": 0
