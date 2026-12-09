@@ -1,16 +1,8 @@
 {
-  "updated": "2026-12-09T03:20:13.048521",
+  "updated": "2026-12-09T20:04:53.977883",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
-    {
-      "name": "ディスプレイスタンド付き",
-      "jan": "4902370554564",
-      "buyback": 14200,
-      "category": "その他",
-      "retail": 0,
-      "rate": 0
-    },
     {
       "name": "Nintendo Switch 2 Proコントローラー",
       "jan": "4902370552843",
@@ -18,14 +10,6 @@
       "category": "Switch 2",
       "retail": 9878,
       "rate": 88.07
-    },
-    {
-      "name": "Nintendo Switch Lite グレー",
-      "jan": "4902370542929",
-      "buyback": 28500,
-      "category": "Switch",
-      "retail": 0,
-      "rate": 0
     },
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
@@ -46,7 +30,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 242700,
+      "buyback": 244200,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -62,7 +46,7 @@
     {
       "name": "PlayStation VR2 CFIJ-17000",
       "jan": "4948872016490",
-      "buyback": 47300,
+      "buyback": 47500,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -88,6 +72,14 @@
       "jan": "4902370554595",
       "buyback": 54500,
       "category": "Switch 2",
+      "retail": 0,
+      "rate": 0
+    },
+    {
+      "name": "ディスプレイスタンド付き",
+      "jan": "4902370554564",
+      "buyback": 14200,
+      "category": "その他",
       "retail": 0,
       "rate": 0
     },
@@ -162,6 +154,14 @@
       "category": "Switch 2",
       "retail": 0,
       "rate": 0
+    },
+    {
+      "name": "Nintendo Switch Joy-Con 2 (L) ライトブルー",
+      "jan": "4902370552706",
+      "buyback": 3800,
+      "category": "Switch 2",
+      "retail": 5478,
+      "rate": 69.37
     },
     {
       "name": "instax mini Evo 2 チェキ ブラック",
@@ -270,10 +270,10 @@
     {
       "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
       "jan": "4547410377224",
-      "buyback": 1160,
+      "buyback": 1170,
       "category": "その他",
       "retail": 1100,
-      "rate": 105.45
+      "rate": 106.36
     },
     {
       "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
@@ -294,10 +294,10 @@
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 10枚 WW1",
       "jan": "4547410348613",
-      "buyback": 1300,
+      "buyback": 1150,
       "category": "その他",
       "retail": 1100,
-      "rate": 118.18
+      "rate": 104.55
     },
     {
       "name": "instax mini 90 チェキ ネオクラシック [ブラック]",
