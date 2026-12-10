@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T20:04:53.977883",
+  "updated": "2026-12-10T09:13:40.780192",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
@@ -14,7 +14,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 53700,
+      "buyback": 54200,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -22,7 +22,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
       "jan": "4948872418249",
-      "buyback": 53700,
+      "buyback": 54200,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -30,7 +30,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 244200,
+      "buyback": 244800,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -78,7 +78,7 @@
     {
       "name": "ディスプレイスタンド付き",
       "jan": "4902370554564",
-      "buyback": 14200,
+      "buyback": 14600,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -270,10 +270,10 @@
     {
       "name": "FUJIFILM チェキ用フィルム 10枚入 INSTAX MINI JP 1",
       "jan": "4547410377224",
-      "buyback": 1170,
+      "buyback": 1180,
       "category": "その他",
       "retail": 1100,
-      "rate": 106.36
+      "rate": 107.27
     },
     {
       "name": "FUJIFILM 写ルンです シンプルエース 27枚撮り 2025版",
