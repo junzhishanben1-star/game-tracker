@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:57:30.612760",
+  "updated": "2026-12-12T13:53:50.152159",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
@@ -14,7 +14,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
       "jan": "4948872418249",
-      "buyback": 54900,
+      "buyback": 54500,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -22,7 +22,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 246500,
+      "buyback": 248200,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -30,10 +30,10 @@
     {
       "name": "PlayStation 5 slim CFI-2000A01",
       "jan": "4948872415934",
-      "buyback": 131000,
+      "buyback": 132000,
       "category": "PS5",
       "retail": 79980,
-      "rate": 163.79
+      "rate": 165.04
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
@@ -78,7 +78,7 @@
     {
       "name": "ディスプレイスタンド付き",
       "jan": "4902370554564",
-      "buyback": 14000,
+      "buyback": 12500,
       "category": "その他",
       "retail": 0,
       "rate": 0
