@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T20:59:27.141080",
+  "updated": "2026-12-14T09:27:24.677601",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
@@ -14,7 +14,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
       "jan": "4948872418249",
-      "buyback": 54500,
+      "buyback": 54700,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -22,7 +22,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 248200,
+      "buyback": 250700,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -30,10 +30,10 @@
     {
       "name": "PlayStation 5 slim CFI-2000A01",
       "jan": "4948872415934",
-      "buyback": 132000,
+      "buyback": 133200,
       "category": "PS5",
       "retail": 79980,
-      "rate": 165.04
+      "rate": 166.54
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
@@ -54,7 +54,7 @@
     {
       "name": "Meta Quest 3 512GB",
       "jan": "815820024170",
-      "buyback": 92500,
+      "buyback": 92700,
       "category": "Meta Quest",
       "retail": 0,
       "rate": 0
@@ -78,7 +78,7 @@
     {
       "name": "ディスプレイスタンド付き",
       "jan": "4902370554564",
-      "buyback": 12500,
+      "buyback": 13200,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -86,7 +86,7 @@
     {
       "name": "Nintendo Switch 2 スプラトゥーン レイダース セット 国内版",
       "jan": "4902370554779",
-      "buyback": 54500,
+      "buyback": 56000,
       "category": "Switch 2",
       "retail": 0,
       "rate": 0
@@ -134,7 +134,7 @@
     {
       "name": "Nintendo Switch Joy-Con 2 (L)/(R) ブルー/ライトイエロー BEE-A-JACAC",
       "jan": "4902370554205",
-      "buyback": 8400,
+      "buyback": 8500,
       "category": "Switch 2",
       "retail": 0,
       "rate": 0
@@ -142,15 +142,15 @@
     {
       "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトブルー/ライトレッド BEE-A-JAAAA",
       "jan": "4902370552744",
-      "buyback": 8400,
+      "buyback": 8500,
       "category": "Switch 2",
       "retail": 9878,
-      "rate": 85.04
+      "rate": 86.05
     },
     {
       "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトパープル/ライトグリーン BEE-A-JABAB",
       "jan": "4902370553871",
-      "buyback": 8400,
+      "buyback": 8500,
       "category": "Switch 2",
       "retail": 0,
       "rate": 0
