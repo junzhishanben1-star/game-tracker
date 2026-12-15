@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:27:24.677601",
+  "updated": "2026-12-15T09:35:45.293362",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
@@ -14,7 +14,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション ミッドナイト ブラック 日本語専用 CFI-2200B02S",
       "jan": "4948872418249",
-      "buyback": 54700,
+      "buyback": 55000,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -22,7 +22,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 250700,
+      "buyback": 251300,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -30,15 +30,15 @@
     {
       "name": "PlayStation 5 slim CFI-2000A01",
       "jan": "4948872415934",
-      "buyback": 133200,
+      "buyback": 133800,
       "category": "PS5",
       "retail": 79980,
-      "rate": 166.54
+      "rate": 167.29
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
       "jan": "4948872416030",
-      "buyback": 9700,
+      "buyback": 9800,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -54,10 +54,26 @@
     {
       "name": "Meta Quest 3 512GB",
       "jan": "815820024170",
-      "buyback": 92700,
+      "buyback": 93000,
       "category": "Meta Quest",
       "retail": 0,
       "rate": 0
+    },
+    {
+      "name": "Nintendo Switch 2 国内版",
+      "jan": "4902370553024",
+      "buyback": 54000,
+      "category": "Switch 2",
+      "retail": 49980,
+      "rate": 108.04
+    },
+    {
+      "name": "Nintendo Switch 2 多言語対応版",
+      "jan": "4902370552683",
+      "buyback": 81000,
+      "category": "Switch 2",
+      "retail": 69980,
+      "rate": 115.75
     },
     {
       "name": "Nintendo Switch 2 モンスターハンターワイルズ セット 国内版",
@@ -78,7 +94,7 @@
     {
       "name": "ディスプレイスタンド付き",
       "jan": "4902370554564",
-      "buyback": 13200,
+      "buyback": 13000,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -100,20 +116,12 @@
       "rate": 112.04
     },
     {
-      "name": "Nintendo Switch 2 多言語対応版",
-      "jan": "4902370552683",
-      "buyback": 81000,
+      "name": "Nintendo Switch 2（日本語・国内専用）選べるソフト セット",
+      "jan": "4902370555257",
+      "buyback": 56000,
       "category": "Switch 2",
-      "retail": 69980,
-      "rate": 115.75
-    },
-    {
-      "name": "Nintendo Switch 2 国内版",
-      "jan": "4902370553024",
-      "buyback": 54000,
-      "category": "Switch 2",
-      "retail": 49980,
-      "rate": 108.04
+      "retail": 0,
+      "rate": 0
     },
     {
       "name": "Nintendo Switch 2 マリオカート ワールド セット 国内版",
@@ -154,14 +162,6 @@
       "category": "Switch 2",
       "retail": 0,
       "rate": 0
-    },
-    {
-      "name": "Nintendo Switch Joy-Con 2 (L) ライトブルー",
-      "jan": "4902370552706",
-      "buyback": 3800,
-      "category": "Switch 2",
-      "retail": 5478,
-      "rate": 69.37
     },
     {
       "name": "instax mini Evo 2 チェキ ブラック",
