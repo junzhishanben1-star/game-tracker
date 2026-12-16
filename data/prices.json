@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:38:52.473962",
+  "updated": "2026-12-16T16:46:51.418327",
   "source": "mobile-ichiban.com",
   "count": 44,
   "products": [
@@ -22,7 +22,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 56300,
+      "buyback": 56500,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -30,7 +30,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 251800,
+      "buyback": 252000,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -38,10 +38,10 @@
     {
       "name": "PlayStation 5 slim CFI-2000A01",
       "jan": "4948872415934",
-      "buyback": 134300,
+      "buyback": 134500,
       "category": "PS5",
       "retail": 79980,
-      "rate": 167.92
+      "rate": 168.17
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
@@ -62,7 +62,7 @@
     {
       "name": "Meta Quest 3 512GB",
       "jan": "815820024170",
-      "buyback": 93000,
+      "buyback": 93100,
       "category": "Meta Quest",
       "retail": 0,
       "rate": 0
