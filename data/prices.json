@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:52:34.241979",
+  "updated": "2026-12-17T12:30:14.824860",
   "source": "mobile-ichiban.com",
   "count": 44,
   "products": [
@@ -12,6 +12,14 @@
       "rate": 88.07
     },
     {
+      "name": "Nintendo Switch Lite グレー",
+      "jan": "4902370542929",
+      "buyback": 29300,
+      "category": "Switch",
+      "retail": 0,
+      "rate": 0
+    },
+    {
       "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
       "jan": "4948872417525",
       "buyback": 16800,
@@ -22,7 +30,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 56500,
+      "buyback": 57000,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -30,18 +38,10 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 253300,
+      "buyback": 254700,
       "category": "PS5",
       "retail": 0,
       "rate": 0
-    },
-    {
-      "name": "PlayStation 5 slim CFI-2000A01",
-      "jan": "4948872415934",
-      "buyback": 135000,
-      "category": "PS5",
-      "retail": 79980,
-      "rate": 168.79
     },
     {
       "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
@@ -60,10 +60,26 @@
       "rate": 0
     },
     {
+      "name": "Meta Quest 3S 128GB",
+      "jan": "815820025238",
+      "buyback": 49300,
+      "category": "Meta Quest",
+      "retail": 0,
+      "rate": 0
+    },
+    {
       "name": "Meta Quest 3 512GB",
       "jan": "815820024170",
-      "buyback": 93300,
+      "buyback": 93400,
       "category": "Meta Quest",
+      "retail": 0,
+      "rate": 0
+    },
+    {
+      "name": "グランド・セフト・オートVI /PS5",
+      "jan": "4571304479312",
+      "buyback": 10800,
+      "category": "PS5",
       "retail": 0,
       "rate": 0
     },
@@ -102,7 +118,7 @@
     {
       "name": "ディスプレイスタンド付き",
       "jan": "4902370554564",
-      "buyback": 13000,
+      "buyback": 12700,
       "category": "その他",
       "retail": 0,
       "rate": 0
@@ -138,22 +154,6 @@
       "category": "Switch 2",
       "retail": 55980,
       "rate": 104.5
-    },
-    {
-      "name": "Nintendo Switch 2 Proコントローラー バイオハザード レクイエム エディション",
-      "jan": "4902370553802",
-      "buyback": 10300,
-      "category": "Switch 2",
-      "retail": 0,
-      "rate": 0
-    },
-    {
-      "name": "Nintendo Switch Joy-Con 2 (L)/(R) ブルー/ライトイエロー BEE-A-JACAC",
-      "jan": "4902370554205",
-      "buyback": 8500,
-      "category": "Switch 2",
-      "retail": 0,
-      "rate": 0
     },
     {
       "name": "instax mini Evo 2 チェキ ブラック",
