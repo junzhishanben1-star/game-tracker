@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T09:13:57.625872",
+  "updated": "2026-12-18T17:27:55.934551",
   "source": "mobile-ichiban.com",
   "count": 44,
   "products": [
@@ -70,7 +70,7 @@
     {
       "name": "グランド・セフト・オートVI /PS5",
       "jan": "4571304479312",
-      "buyback": 10800,
+      "buyback": 10900,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -78,10 +78,10 @@
     {
       "name": "Nintendo Switch 2 国内版",
       "jan": "4902370553024",
-      "buyback": 53500,
+      "buyback": 54000,
       "category": "Switch 2",
       "retail": 49980,
-      "rate": 107.04
+      "rate": 108.04
     },
     {
       "name": "Nintendo Switch 2 多言語対応版",
