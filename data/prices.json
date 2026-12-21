@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T04:17:32.416031",
+  "updated": "2026-12-21T14:25:51.234068",
   "source": "mobile-ichiban.com",
-  "count": 44,
+  "count": 45,
   "products": [
     {
       "name": "Nintendo Switch Lite グレー",
@@ -36,14 +36,6 @@
       "rate": 0
     },
     {
-      "name": "PS5 ディスクドライブ(Slimモデル用) CFI-ZDD1J",
-      "jan": "4948872416030",
-      "buyback": 9900,
-      "category": "PS5",
-      "retail": 0,
-      "rate": 0
-    },
-    {
       "name": "PlayStation VR2 CFIJ-17000",
       "jan": "4948872016490",
       "buyback": 47200,
@@ -52,9 +44,25 @@
       "rate": 0
     },
     {
+      "name": "Xbox series x",
+      "jan": "4549576275383",
+      "buyback": 135500,
+      "category": "その他",
+      "retail": 0,
+      "rate": 0
+    },
+    {
+      "name": "Xbox series x",
+      "jan": "4549576161617",
+      "buyback": 135500,
+      "category": "その他",
+      "retail": 0,
+      "rate": 0
+    },
+    {
       "name": "Meta Quest 3S 128GB",
       "jan": "815820025238",
-      "buyback": 49800,
+      "buyback": 49900,
       "category": "Meta Quest",
       "retail": 0,
       "rate": 0
@@ -62,7 +70,7 @@
     {
       "name": "Meta Quest 3 512GB",
       "jan": "815820024170",
-      "buyback": 93900,
+      "buyback": 94000,
       "category": "Meta Quest",
       "retail": 0,
       "rate": 0
@@ -78,10 +86,10 @@
     {
       "name": "Nintendo Switch 2 国内版",
       "jan": "4902370553024",
-      "buyback": 54000,
+      "buyback": 54300,
       "category": "Switch 2",
       "retail": 49980,
-      "rate": 108.04
+      "rate": 108.64
     },
     {
       "name": "Nintendo Switch 2 多言語対応版",
@@ -206,7 +214,7 @@
     {
       "name": "instax mini 13 ドリーミーパープル",
       "jan": "4547410564679",
-      "buyback": 10400,
+      "buyback": 10300,
       "category": "その他",
       "retail": 0,
       "rate": 0
