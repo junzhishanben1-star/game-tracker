@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21T22:24:52.165319",
+  "updated": "2026-12-22T05:46:15.661846",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
     {
       "name": "Nintendo Switch Lite グレー",
       "jan": "4902370542929",
-      "buyback": 29300,
+      "buyback": 29000,
       "category": "Switch",
       "retail": 0,
       "rate": 0
@@ -22,7 +22,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 57400,
+      "buyback": 57700,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -38,7 +38,7 @@
     {
       "name": "PlayStation VR2 CFIJ-17000",
       "jan": "4948872016490",
-      "buyback": 47200,
+      "buyback": 47000,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -62,7 +62,7 @@
     {
       "name": "Meta Quest 3S 128GB",
       "jan": "815820025238",
-      "buyback": 49900,
+      "buyback": 50000,
       "category": "Meta Quest",
       "retail": 0,
       "rate": 0
@@ -94,10 +94,10 @@
     {
       "name": "Nintendo Switch 2 多言語対応版",
       "jan": "4902370552683",
-      "buyback": 81000,
+      "buyback": 80000,
       "category": "Switch 2",
       "retail": 69980,
-      "rate": 115.75
+      "rate": 114.32
     },
     {
       "name": "Nintendo Switch 2 モンスターハンターワイルズ セット 国内版",
@@ -118,7 +118,7 @@
     {
       "name": "ディスプレイスタンド付き",
       "jan": "4902370554564",
-      "buyback": 13100,
+      "buyback": 13000,
       "category": "その他",
       "retail": 0,
       "rate": 0
