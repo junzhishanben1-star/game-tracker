@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-22T05:46:15.661846",
+  "updated": "2026-12-22T13:36:30.641412",
   "source": "mobile-ichiban.com",
-  "count": 45,
+  "count": 46,
   "products": [
     {
       "name": "Nintendo Switch Lite グレー",
       "jan": "4902370542929",
-      "buyback": 29000,
+      "buyback": 28500,
       "category": "Switch",
       "retail": 0,
       "rate": 0
@@ -30,7 +30,7 @@
     {
       "name": "PlayStation 5 Pro CFI-7100B01 2TB 2025版",
       "jan": "4948872417075",
-      "buyback": 257000,
+      "buyback": 258500,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -78,7 +78,7 @@
     {
       "name": "グランド・セフト・オートVI /PS5",
       "jan": "4571304479312",
-      "buyback": 10900,
+      "buyback": 11000,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -86,10 +86,10 @@
     {
       "name": "Nintendo Switch 2 国内版",
       "jan": "4902370553024",
-      "buyback": 54300,
+      "buyback": 53800,
       "category": "Switch 2",
       "retail": 49980,
-      "rate": 108.64
+      "rate": 107.64
     },
     {
       "name": "Nintendo Switch 2 多言語対応版",
@@ -110,7 +110,7 @@
     {
       "name": "Nintendo Switch 2 ゼルダの伝説 40周年 アニバーサリーエディション 国内版",
       "jan": "4902370554595",
-      "buyback": 54500,
+      "buyback": 55000,
       "category": "Switch 2",
       "retail": 0,
       "rate": 0
@@ -160,6 +160,22 @@
       "jan": "4902370553802",
       "buyback": 10300,
       "category": "Switch 2",
+      "retail": 0,
+      "rate": 0
+    },
+    {
+      "name": "Nintendo Switch 2 Proコントローラー",
+      "jan": "4902370552843",
+      "buyback": 8500,
+      "category": "Switch 2",
+      "retail": 9878,
+      "rate": 86.05
+    },
+    {
+      "name": "instax mini Evo チェキ USB ブラウン",
+      "jan": "4547410520125",
+      "buyback": 26500,
+      "category": "その他",
       "retail": 0,
       "rate": 0
     },
@@ -314,14 +330,6 @@
       "category": "その他",
       "retail": 28600,
       "rate": 152.1
-    },
-    {
-      "name": "instax mini 12 クレイホワイト",
-      "jan": "4547410489149",
-      "buyback": 10700,
-      "category": "その他",
-      "retail": 16800,
-      "rate": 63.69
     },
     {
       "name": "Apple HomePod mini 2 MGHJ4J/A [ミッドナイト]",
