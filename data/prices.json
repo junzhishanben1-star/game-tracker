@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:06:47.166678",
+  "updated": "2026-12-25T09:57:04.509716",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
@@ -14,7 +14,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 57700,
+      "buyback": 54700,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -38,7 +38,7 @@
     {
       "name": "PlayStation VR2 CFIJ-17000",
       "jan": "4948872016490",
-      "buyback": 47000,
+      "buyback": 47300,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -46,7 +46,7 @@
     {
       "name": "Meta Quest 3S 128GB",
       "jan": "815820025238",
-      "buyback": 50100,
+      "buyback": 50300,
       "category": "Meta Quest",
       "retail": 0,
       "rate": 0
@@ -54,7 +54,7 @@
     {
       "name": "Meta Quest 3 512GB",
       "jan": "815820024170",
-      "buyback": 94300,
+      "buyback": 94400,
       "category": "Meta Quest",
       "retail": 0,
       "rate": 0
@@ -150,10 +150,10 @@
     {
       "name": "Nintendo Switch 2 Proコントローラー",
       "jan": "4902370552843",
-      "buyback": 8500,
+      "buyback": 8400,
       "category": "Switch 2",
       "retail": 9878,
-      "rate": 86.05
+      "rate": 85.04
     },
     {
       "name": "Nintendo Switch Joy-Con 2 (L)/(R) ブルー/ライトイエロー BEE-A-JACAC",
@@ -294,10 +294,10 @@
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 20枚 WW2",
       "jan": "4547410370003",
-      "buyback": 2300,
+      "buyback": 2280,
       "category": "その他",
       "retail": 2100,
-      "rate": 109.52
+      "rate": 108.57
     },
     {
       "name": "FUJIFILM チェキスクエア用 フィルム 10枚 WW1",
