@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:57:30.688624",
+  "updated": "2026-12-26T09:29:35.046796",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
@@ -14,7 +14,7 @@
     {
       "name": "PlayStation 5 デジタル・エディション 日本語専用 CFI-2200B01 [825GB]",
       "jan": "4948872417419",
-      "buyback": 54700,
+      "buyback": 54000,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -78,10 +78,10 @@
     {
       "name": "Nintendo Switch 2 多言語対応版",
       "jan": "4902370552683",
-      "buyback": 80000,
+      "buyback": 79300,
       "category": "Switch 2",
       "retail": 69980,
-      "rate": 114.32
+      "rate": 113.32
     },
     {
       "name": "Nintendo Switch 2 モンスターハンターワイルズ セット 国内版",
@@ -150,10 +150,10 @@
     {
       "name": "Nintendo Switch 2 Proコントローラー",
       "jan": "4902370552843",
-      "buyback": 8400,
+      "buyback": 8300,
       "category": "Switch 2",
       "retail": 9878,
-      "rate": 85.04
+      "rate": 84.03
     },
     {
       "name": "Nintendo Switch Joy-Con 2 (L)/(R) ブルー/ライトイエロー BEE-A-JACAC",
