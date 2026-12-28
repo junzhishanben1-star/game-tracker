@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28T00:39:33.201369",
+  "updated": "2026-12-28T10:55:42.279873",
   "source": "mobile-ichiban.com",
   "count": 45,
   "products": [
     {
       "name": "PS5 ワイヤレスコントローラー “グランド・セフト・オートVI” ブラック リミテッドエディション CFI-ZCT2JZH",
       "jan": "4948872417525",
-      "buyback": 16000,
+      "buyback": 15500,
       "category": "PS5",
       "retail": 0,
       "rate": 0
@@ -40,14 +40,6 @@
       "jan": "4948872016490",
       "buyback": 47300,
       "category": "PS5",
-      "retail": 0,
-      "rate": 0
-    },
-    {
-      "name": "Meta Quest 3S 128GB",
-      "jan": "815820025238",
-      "buyback": 50300,
-      "category": "Meta Quest",
       "retail": 0,
       "rate": 0
     },
@@ -150,10 +142,10 @@
     {
       "name": "Nintendo Switch 2 Proコントローラー",
       "jan": "4902370552843",
-      "buyback": 8200,
+      "buyback": 8100,
       "category": "Switch 2",
       "retail": 9878,
-      "rate": 83.01
+      "rate": 82.0
     },
     {
       "name": "Nintendo Switch Joy-Con 2 (L)/(R) ブルー/ライトイエロー BEE-A-JACAC",
@@ -162,6 +154,14 @@
       "category": "Switch 2",
       "retail": 0,
       "rate": 0
+    },
+    {
+      "name": "Nintendo Switch Joy-Con 2 (L)/(R) ライトブルー/ライトレッド BEE-A-JAAAA",
+      "jan": "4902370552744",
+      "buyback": 8300,
+      "category": "Switch 2",
+      "retail": 9878,
+      "rate": 84.03
     },
     {
       "name": "instax mini Evo チェキ USB ブラウン",
